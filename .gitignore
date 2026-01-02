@@ -1,0 +1,56 @@
+cat > /home/sandeep/Music/project/.gitignore << 'EOF'
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Gradle (if used)
+.gradle/
+build/
+
+# Node (if used)
+node_modules/
+npm-debug.log
+
+# Environment variables
+.env
+.env.local
+EOF
